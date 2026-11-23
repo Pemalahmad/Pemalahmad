@@ -2,20 +2,30 @@
 
 I run strategy and operations for Tesla across the GCC and south EMEA, and I build the data tools that tell managers where to act. Based in Dubai, ten years from market research and engineering to regional leadership.
 
-## 🚀 Featured Projects
+## 🚀 Featured projects
 
-- **[FleetOps KPI](https://github.com/Pemalahmad/FleetOps-KPI-Dashboard)** · [try it live](https://pemalahmad.github.io/FleetOps-KPI-Dashboard/)  
-  Fleet software that runs in your browser: a 3D garage where every vehicle has a next move, a fleet register built from Excel and scanned registration cards, and every KPI connected by tested SQL. Your data never leaves your device.
-- **[Metric network](https://pemalahmad.github.io/FleetOps-KPI-Dashboard/network/)**  
-  Every fleet KPI as one system of equations: exact identities checked on every build, measured drivers with standard errors and p-values, and a what-if simulator.
-- **[Drivers & trips](https://pemalahmad.github.io/FleetOps-KPI-Dashboard/drivers/)**  
-  Driver compliance in one view: licence class against the vehicle, licence validity, fines and tickets per driver, and alert rules on telematics trips.
-- **[The Three Clocks Doctrine](https://github.com/Pemalahmad/FleetOps-KPI-Dashboard/blob/main/docs/DOCTRINE.md)**  
-  The operating model behind it all: the job card is the workshop's story, key-to-key is the customer's, and a vehicle is not fixed until it is earning again.
-- **[FleetOps offline](https://github.com/Pemalahmad/FleetOps-KPI-Dashboard/releases/latest)**  
-  The same app as a download for Mac, Windows and Linux. Runs on your own computer, no internet needed.
+### [FleetOps KPI](https://github.com/Pemalahmad/FleetOps-KPI-Dashboard) · [try it live](https://pemalahmad.github.io/FleetOps-KPI-Dashboard/) · [2-minute walkthrough](https://github.com/Pemalahmad/FleetOps-KPI-Dashboard/blob/main/docs/walkthrough.mp4)
 
-[![FleetOps: the 3D garage](https://raw.githubusercontent.com/Pemalahmad/FleetOps-KPI-Dashboard/main/docs/web-garage.gif)](https://pemalahmad.github.io/FleetOps-KPI-Dashboard/)
+Fleet operations software that runs entirely in the browser: no server, no account, and the owner's data never leaves the device. The same tested SQL pipeline runs in the browser and in a Python CLI.
+
+- **Visual garage:** every vehicle in the zone it is really in, behind safety gates that cannot be skipped: an expired document, an open repair or an open damage case keeps it off the road.
+- **GCC compliance by country:** each vehicle checked against the UAE, Saudi, Qatari, Kuwaiti, Bahraini or Omani rules for registration, insurance, inspection and operating cards, with the authority, a dated source and a confidence level.
+- **Service board:** repair orders from booking to delivery, with check-in condition, tyres, odometer in and out, warranty, recall, retrofit and customer-pay lines, technician hours, parts and invoices.
+- **Dispatch lab:** shortest-distance, highest-margin and least-deadhead dispatch compared on on-time delivery, empty miles, driver utilisation and margin, with 95% confidence intervals.
+- **Metric network:** every fleet KPI as one system of equations, with exact identities checked on every build and measured drivers with confidence intervals.
+- **Damage escalation:** a full damage case from report to controlled return (SOP-09), with evidence, notification deadlines, approvals and an audit trail.
+
+[![FleetOps: the GCC compliance view from the walkthrough](https://raw.githubusercontent.com/Pemalahmad/FleetOps-KPI-Dashboard/main/docs/walkthrough-poster.jpg)](https://github.com/Pemalahmad/FleetOps-KPI-Dashboard/blob/main/docs/walkthrough.mp4)
+
+**[Read the case study](https://github.com/Pemalahmad/FleetOps-KPI-Dashboard/blob/main/docs/CASE_STUDY.md)**: what it finds in a 6,500-vehicle demo fleet across the GCC and Türkiye, and what a real pilot would measure.
+
+### [Value Lever Simulator](https://github.com/Pemalahmad/ebitda-value-lever-simulator) · [try it live](https://pemalahmad.github.io/ebitda-value-lever-simulator/)
+
+A working model of a group strategy and value-creation mandate: operating KPIs across six verticals flow through a driver-based P&L to EBITDA, enterprise value and cash.
+
+- **Value plays:** REIT carve-out, IPO, land-bank JV, asset-light expansion, platform consolidation and bolt-on M&A, each as a transparent mini-model.
+- **Regional fund benchmark:** PIF, ADIA, ICD, Mubadala, QIA and ADQ, with every figure cited.
+- **Dubai market tracker:** official DLD data, a fair-value check on asking prices, and an opportunity screen ranking sectors, themes and companies.
 
 ## 🏆 Highlights
 
@@ -24,11 +34,15 @@ I run strategy and operations for Tesla across the GCC and south EMEA, and I bui
 - Cut operating spend by about 20%, saving up to $40M a year, and lifted service productivity by about 30%.
 - Regional remit of about $300M revenue per quarter and an organisation of up to 3,500 people.
 
-## 📫 Let's Connect
+## 🛠️ How I build
 
-| 💼 LinkedIn | 🚗 FleetOps | 🐙 GitHub |
-| :---------: | :---------: | :-------: |
-| [in/pemalahmad](https://linkedin.com/in/pemalahmad) | [pemalahmad.github.io/FleetOps-KPI-Dashboard](https://pemalahmad.github.io/FleetOps-KPI-Dashboard/) | [@Pemalahmad](https://github.com/Pemalahmad) |
+Tested before it ships (SQL data tests, unit and end-to-end tests, CI on every push), private by design (strict Content Security Policy, encryption at rest, no telemetry), and honest about its numbers: every figure dated, sourced, or labelled as simulated.
+
+## 📫 Let's connect
+
+| 💼 LinkedIn | 🚗 FleetOps | 📈 Value Lever Simulator |
+| :---------: | :---------: | :----------------------: |
+| [in/pemalahmad](https://linkedin.com/in/pemalahmad) | [Live demo](https://pemalahmad.github.io/FleetOps-KPI-Dashboard/) | [Live demo](https://pemalahmad.github.io/ebitda-value-lever-simulator/) |
 
 ---
 
