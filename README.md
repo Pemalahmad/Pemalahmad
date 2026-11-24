@@ -28,24 +28,27 @@ Fleet operations software that runs entirely in the browser: no server, no accou
 
 **[Read the case study](https://github.com/Pemalahmad/FleetOps-KPI-Dashboard/blob/main/docs/CASE_STUDY.md)**: what it finds in a 6,500-vehicle demo fleet across the GCC and Türkiye, and what a real pilot would measure.
 
-### [Value Lever Simulator](https://github.com/Pemalahmad/ebitda-value-lever-simulator) · [try it live](https://pemalahmad.github.io/ebitda-value-lever-simulator/)
+### [Value Lever](https://github.com/Pemalahmad/ebitda-value-lever-simulator) · [try it live](https://pemalahmad.github.io/ebitda-value-lever-simulator/)
 
-A working model of a group strategy and value-creation mandate: operating KPIs across six verticals flow through a driver-based P&L to EBITDA, enterprise value and cash.
+A decision workspace for investing and creating value in Dubai, built like a business-development document: five tabs, one design, every figure traceable to its source or its formula.
 
-- **Value plays:** REIT carve-out, IPO, land-bank JV, asset-light expansion, platform consolidation and bolt-on M&A, each as a transparent mini-model.
-- **Regional fund benchmark:** PIF, ADIA, ICD, Mubadala, QIA and ADQ, with every figure cited.
-- **Dubai market tracker:** official DLD data, a fair-value check on asking prices, and an opportunity screen ranking sectors, themes and companies.
+- **Live Market:** 20 markets and 9 local and maritime news feeds refreshed every six hours, KPIs to watch against their triggers, a signal register and a decision journal.
+- **Market Tracker:** official DLD data with a volume-versus-price variance bridge (2025: 96% of growth came from more deals, not higher prices).
+- **Market Entry:** where to set up in the UAE by business type, every step per route with the platform to use (Invest in Dubai, TAMM, Ejari, EmaraTax…), cost, time and bottleneck, plus VARA crypto licensing.
+- **Value Plan:** levers flow through a driver-based P&L to EBITDA and value, with a variance waterfall, rolling 12 months, assumption sensitivity, scorecard, business case and a one-page board memo.
+- **Portfolio Lab:** sum of the parts with intercompany eliminations, corporate-finance plays with a live-impact panel, and a capex and opex case for new companies.
+- **Built to be trusted:** 75 tests, 75 workbook consistency checks, a strict Content Security Policy and pinned CI.
 
-[![Value Lever Simulator: moving operating levers, completing missions, then the scorecard, business case and board memo](https://raw.githubusercontent.com/Pemalahmad/ebitda-value-lever-simulator/main/docs/demo.gif)](https://pemalahmad.github.io/ebitda-value-lever-simulator/)
+[![Value Lever: live market, value plan and portfolio lab](https://raw.githubusercontent.com/Pemalahmad/ebitda-value-lever-simulator/main/docs/demo.gif)](https://pemalahmad.github.io/ebitda-value-lever-simulator/)
 
 <table>
 <tr>
-<td width="50%"><a href="https://pemalahmad.github.io/ebitda-value-lever-simulator/"><img src="https://raw.githubusercontent.com/Pemalahmad/ebitda-value-lever-simulator/main/docs/screenshot-simulator.png" alt="Value Lever Simulator: operating levers flowing to EBITDA and enterprise value" /></a><br /><sub><b>Simulator</b></sub></td>
-<td width="50%"><a href="https://pemalahmad.github.io/ebitda-value-lever-simulator/"><img src="https://raw.githubusercontent.com/Pemalahmad/ebitda-value-lever-simulator/main/docs/screenshot-opportunities.png" alt="Value Lever Simulator: opportunity screen ranking sectors, themes and companies" /></a><br /><sub><b>Opportunity screen</b></sub></td>
+<td width="50%"><a href="https://pemalahmad.github.io/ebitda-value-lever-simulator/#tab=pulse"><img src="https://raw.githubusercontent.com/Pemalahmad/ebitda-value-lever-simulator/main/docs/screenshot-pulse.png" alt="Value Lever: live market pulse with KPIs to watch and the signal register" /></a><br /><sub><b>Live Market</b></sub></td>
+<td width="50%"><a href="https://pemalahmad.github.io/ebitda-value-lever-simulator/#tab=value"><img src="https://raw.githubusercontent.com/Pemalahmad/ebitda-value-lever-simulator/main/docs/screenshot-variance.png" alt="Value Lever: EBITDA variance waterfall and KPIs to watch" /></a><br /><sub><b>Value Plan: variance bridge</b></sub></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://pemalahmad.github.io/ebitda-value-lever-simulator/"><img src="https://raw.githubusercontent.com/Pemalahmad/ebitda-value-lever-simulator/main/docs/screenshot-market.png" alt="Value Lever Simulator: Dubai market tracker from official DLD data" /></a><br /><sub><b>Market tracker</b></sub></td>
-<td width="50%"><a href="https://pemalahmad.github.io/ebitda-value-lever-simulator/"><img src="https://raw.githubusercontent.com/Pemalahmad/ebitda-value-lever-simulator/main/docs/screenshot-group.png" alt="Value Lever Simulator: group and regional fund benchmark" /></a><br /><sub><b>Group &amp; funds</b></sub></td>
+<td width="50%"><a href="https://pemalahmad.github.io/ebitda-value-lever-simulator/#tab=entry"><img src="https://raw.githubusercontent.com/Pemalahmad/ebitda-value-lever-simulator/main/docs/screenshot-entry.png" alt="Value Lever: UAE market entry guide" /></a><br /><sub><b>Market Entry</b></sub></td>
+<td width="50%"><a href="https://pemalahmad.github.io/ebitda-value-lever-simulator/#tab=portfolio"><img src="https://raw.githubusercontent.com/Pemalahmad/ebitda-value-lever-simulator/main/docs/screenshot-newco.png" alt="Value Lever: new company capex and opex case" /></a><br /><sub><b>Portfolio Lab: new company case</b></sub></td>
 </tr>
 </table>
 
@@ -62,7 +65,7 @@ Tested before it ships (SQL data tests, unit and end-to-end tests, CI on every p
 
 ## 📫 Let's connect
 
-| 💼 LinkedIn | 🚗 FleetOps | 📈 Value Lever Simulator |
+| 💼 LinkedIn | 🚗 FleetOps | 📈 Value Lever |
 | :---------: | :---------: | :----------------------: |
 | [in/pemalahmad](https://linkedin.com/in/pemalahmad) | [Live demo](https://pemalahmad.github.io/FleetOps-KPI-Dashboard/) | [Live demo](https://pemalahmad.github.io/ebitda-value-lever-simulator/) |
 
