@@ -1,6 +1,6 @@
 # Hi, I'm Mohammad 👋
 
-I run strategy and operations for Tesla across the GCC and south EMEA, and I build the data tools that tell managers where to act. Based in Dubai, ten years from market research and engineering to regional leadership.
+I work in operations strategy at Tesla across the UAE, Saudi Arabia and Qatar, and I build data and AI tools that help teams decide where to act. Based in Dubai, with 7+ years across EV operations and structural engineering.
 
 ## 🚀 Featured projects
 
@@ -54,10 +54,10 @@ A decision workspace for investing and creating value in Dubai, built like a bus
 
 ## 🏆 Highlights
 
-- Scaled Tesla's regional network from 10 to 950+ customer-facing locations across 10 markets.
-- Launched seven markets: UAE, Saudi Arabia, Qatar, Oman, Jordan, Morocco and Turkey.
-- Cut operating spend by about 20%, saving up to $40M a year, and lifted service productivity by about 30%.
-- Regional remit of about $300M revenue per quarter and an organisation of up to 3,500 people.
+- Raised service throughput and productivity by about 30% in turnarounds at Tesla.
+- Cut Tesla operating spend by about 20%.
+- Took consumer-finance products through central-bank approval in the UAE and Saudi Arabia.
+- Built Microsoft Foundry AI workflows and Power BI dashboards used inside Tesla.
 
 ## 🛠️ How I build
 
